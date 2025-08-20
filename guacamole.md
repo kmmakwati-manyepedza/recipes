@@ -4,4 +4,4 @@
 * lemon
 * salt
 ## Instructions
-
+Remove stone from avocado
